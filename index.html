@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Pidugu Lakshmi Chaitanya </title>
+    <meta name="description"
+        content="Professional portfolio of John Doe, a passionate Web Developer and UI/UX Designer.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-container">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header id="header" class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">PLC<span class="logo-dot">.</span></a>
+
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#internships" class="nav-link">Internships</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <!-- Left floating socials -->
+           
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <h2 class="greeting">Hello, I'm</h2>
+                    <h1 class="name">Lakshmi Chaitanya<br><span class="surname">Pidugu</span></h1>
+                    <h3 class="tagline">SOFTWARE ENGINEER | AI & DATA ANALYTICS ENTHUSIAST</h3>
+                    <p class="intro">Aspiring Software Engineer with hands-on experience in Full-Stack Development, AI, and Data Analytics. Passionate about building scalable, data-driven applications that solve real-world problems and deliver exceptional user experiences.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Contact Me <i class="fas fa-paper-plane"></i></a>
+                        <a href="https://drive.google.com/file/d/1JR7S3o8RbOd72ptkxyEUMLIiWyKrAM0F/view?usp=drivesdk"
+                            class="btn btn-secondary">View Resume <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+                <div class="hero-image reveal">
+                    <!-- Blob & Squiggle Background -->
+                  
+                    
+                    <!-- Radiating lines (dashes) -->
+                    <div class="dash-pattern">
+                        <svg width="80" height="80" viewBox="0 0 80 80">
+                            <line x1="20" y1="50" x2="10" y2="20" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                            <line x1="40" y1="45" x2="40" y2="15" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                            <line x1="60" y1="50" x2="70" y2="20" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+
+                    <!-- Dot pattern -->
+                    <div class="dot-pattern"></div>
+
+                    <img
+                        src="https://res.cloudinary.com/dq84jhcak/image/upload/v1782149896/ChatGPT_Image_Jun_22_2026_11_07_01_PM_n7prjb.png"
+                        alt="Profile Image">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="about-layout">
+                    <!-- Left Column: Image and Stats -->
+                    <div class="about-left reveal">
+                        <div class="about-image-wrapper">
+                            <img src="https://res.cloudinary.com/dq84jhcak/image/upload/v1780045031/WhatsApp_Image_2026-05-29_at_2.24.29_PM_jcjmtw.jpg" alt="Profile Image">
+                        </div>
+                        <div class="about-stats-grid">
+                            <div class="about-stat-card">
+                                <div class="stat-top">
+                                    <div class="stat-icon-wrapper" style="background: rgba(88, 101, 242, 0.2); color: #5865F2;">
+                                        <i class="fas fa-code"></i>
+                                    </div>
+                                    <h3>5+</h3>
+                                </div>
+                                <p>Projects Completed</p>
+                            </div>
+                            <div class="about-stat-card">
+                                <div class="stat-top">
+                                    <div class="stat-icon-wrapper" style="background: rgba(230, 126, 34, 0.2); color: #E67E22;">
+                                        <i class="fas fa-desktop"></i>
+                                    </div>
+                                    <h3>6+</h3>
+                                </div>
+                                <p>Certifications</p>
+                            </div>
+                            <div class="about-stat-card">
+                                <div class="stat-top">
+                                    <div class="stat-icon-wrapper" style="background: rgba(232, 67, 147, 0.2); color: #E84393;">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <h3>5+</h3>
+                                </div>
+                                <p>Hackathons</p>
+                            </div>
+                            <div class="about-stat-card">
+                                <div class="stat-top">
+                                    <div class="stat-icon-wrapper" style="background: rgba(46, 204, 113, 0.2); color: #2ECC71;">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <h3>120+</h3>
+                                </div>
+                                <p>DSA Problems Solved</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column: Bio and Education -->
+                    <div class="about-right reveal">
+                        <div class="about-header">
+                            <h2 class="section-title left-align">About Me</h2>
+                            <div class="title-line left-align"></div>
+                        </div>
+                        <div class="about-bio">
+                            <p>I am an Information Technology student passionate about Full-Stack Development, Data Analytics, and AI. I enjoy building user-friendly web applications and transforming data into meaningful insights that solve real-world problems.</p>
+                            <br>
+                            <p>Skilled in Python, Java, SQL, JavaScript, HTML, CSS, Node.js, Express.js, and Power BI, I strengthen my expertise through projects, hackathons, and continuous learning.
+
+I am eager to apply my skills to real-world challenges, contribute to impactful solutions, and grow as a software engineer.
+</p>
+                        </div>
+                        
+                        <div class="education-section">
+                            <div class="education-header">
+                                <div class="edu-icon-wrapper"><i class="fas fa-graduation-cap"></i></div>
+                                <h3>Education</h3>
+                            </div>
+                            
+                            <div class="edu-timeline">
+                                <!-- Item 1 -->
+                                <div class="edu-item">
+                                    <div class="edu-dot"></div>
+                                    <div class="edu-line"></div>
+                                    <div class="edu-card">
+                                        <div class="edu-card-icon"><i class="fas fa-graduation-cap"></i></div>
+                                        <div class="edu-details">
+                                            <h4>B.Tech Information Technology <span class="badge">Current</span></h4>
+                                            <p>Pragati Engineering College, Surampalem, India</p>
+                                            <p class="score">CGPA: <span>8.84 / 10</span></p>
+                                        </div>
+                                        <div class="edu-date"><i class="far fa-calendar-alt"></i> 2024 &ndash; 2028</div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Item 2 -->
+                                <div class="edu-item">
+                                    <div class="edu-dot"></div>
+                                    <div class="edu-line"></div>
+                                    <div class="edu-card">
+                                        <div class="edu-card-icon"><i class="fas fa-book-open"></i></div>
+                                        <div class="edu-details">
+                                            <h4>Higher Secondary (12th)</h4>
+                                            <p>Aditya Junior College, Kakinada, India</p>
+                                            <p class="score">Percentage: <span>96%</span></p>
+                                        </div>
+                                        <div class="edu-date"><i class="far fa-calendar-alt"></i> 2022 &ndash; 2024</div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Item 3 -->
+                                <div class="edu-item">
+                                    <div class="edu-dot"></div>
+                                    <div class="edu-card">
+                                        <div class="edu-card-icon"><i class="fas fa-school"></i></div>
+                                        <div class="edu-details">
+                                            <h4>Secondary (10th)</h4>
+                                            <p>Aditya High School, Pithapuram, India</p>
+                                            <p class="score">Percentage: <span>97%</span></p>
+                                        </div>
+                                        <div class="edu-date"><i class="far fa-calendar-alt"></i> 2021 &ndash; 2022</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section glass-bg">
+            <div class="container">
+                <div class="section-header reveal" style="text-align: center;">
+                    <h2 class="section-title">My Skills</h2>
+                    <div class="title-line"></div>
+                    <p class="section-subtitle">The technologies and tools I use to build, analyze and deliver impactful solutions.</p>
+                </div>
+                
+                <div class="skills-showcase">
+                    <!-- Top Row: 3 Cards -->
+                    <div class="skills-grid-row">
+                        
+                        <!-- Card 1 -->
+                        <div class="skill-category-card reveal">
+                            <div class="skill-category-header">
+                                <div class="skill-category-icon"><i class="fas fa-code"></i></div>
+                                <div class="skill-category-title">
+                                    <h3>Programming &<br>Web Technologies</h3>
+                                    <div class="skill-category-line"></div>
+                                    <p>Core programming and web technologies I use.</p>
+                                </div>
+                            </div>
+                            <div class="skill-badges">
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"> <span>Python</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"> <span>Java</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL"> <span>SQL</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML"> <span>HTML</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS"> <span>CSS</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"> <span>JavaScript</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="skill-category-card reveal" style="transition-delay: 0.1s;">
+                            <div class="skill-category-header">
+                                <div class="skill-category-icon"><i class="fas fa-chart-bar"></i></div>
+                                <div class="skill-category-title">
+                                    <h3>Data Analytics</h3>
+                                    <div class="skill-category-line"></div>
+                                    <p>Libraries and tools for data analysis and visualization.</p>
+                                </div>
+                            </div>
+                            <div class="skill-badges">
+                                <div class="skill-badge"><i class="fas fa-chart-line" style="color: #F2C811;"></i> <span>Power BI</span></div>
+                                <div class="skill-badge"><i class="fas fa-file-excel" style="color: #217346;"></i> <span>Excel</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas"> <span>Pandas</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy"> <span>NumPy</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="skill-category-card reveal" style="transition-delay: 0.2s;">
+                            <div class="skill-category-header">
+                                <div class="skill-category-icon"><i class="fas fa-laptop-code"></i></div>
+                                <div class="skill-category-title">
+                                    <h3>Full Stack<br>Development</h3>
+                                    <div class="skill-category-line"></div>
+                                    <p>Technologies for building scalable and secure web applications.</p>
+                                </div>
+                            </div>
+                            <div class="skill-badges">
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"> <span>Node.js</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express.js" style="filter: invert(1);"> <span>Express.js</span></div>
+                                <div class="skill-badge"><i class="fas fa-cloud" style="color: #4da6ff;"></i> <span>REST APIs</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"> <span>Git</span></div>
+                                <div class="skill-badge"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" style="filter: invert(1);"> <span>GitHub</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Row: 1 Card -->
+                    <div class="skills-grid-row centered-row">
+                        <!-- Card 4 -->
+                        <div class="skill-category-card reveal" style="transition-delay: 0.3s;">
+                            <div class="skill-category-header">
+                                <div class="skill-category-icon"><i class="fas fa-brain"></i></div>
+                                <div class="skill-category-title">
+                                    <h3>AI Tools</h3>
+                                    <div class="skill-category-line"></div>
+                                    <p>Exploring AI tools and prompt engineering to build smarter solutions.</p>
+                                </div>
+                            </div>
+                            <div class="skill-badges">
+                                <div class="skill-badge"><i class="fas fa-robot" style="color: #10a37f;"></i> <span>ChatGPT</span></div>
+                                <div class="skill-badge"><i class="fas fa-magic" style="color: #9d4edd;"></i> <span>Prompt Engineering</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Recent Projects</h2>
+                    <div class="title-line"></div>
+                    <p class="section-subtitle">A showcase of my recent work. Each project is built with passion, focused on solving real-world problems.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal" data-category="web">
+                        <div class="project-img">
+                            <div class="project-badge">01</div>
+                            <img src="https://res.cloudinary.com/dq84jhcak/image/upload/v1780244715/WhatsApp_Image_2026-05-31_at_9.53.36_PM_vitl01.jpg" alt="Traffic Management System">
+                        </div>
+                        <div class="project-info">
+                            <h3>Traffic Management System</h3>
+                            <p>Smart traffic control system that optimizes signal timings based on vehicle density and automatically reports red-light violations.</p>
+                            
+                            <div class="project-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-camera" style="color: var(--primary-color);"></i>
+                                    <span>Real-time<br>Detection</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-chart-bar" style="color: var(--primary-color);"></i>
+                                    <span>Traffic Density<br>Analytics</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-exclamation-circle" style="color: var(--primary-color);"></i>
+                                    <span>Violation<br>Reporting</span>
+                                </div>
+                            </div>
+
+                            <div class="project-tech">
+                                <span class="tech-tag tech-purple">IoT</span>
+                                <span class="tech-tag tech-purple">Deep Learning (YOLO)</span>
+                                <span class="tech-tag tech-blue">OpenCV</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="https://drive.google.com/file/d/1Sbviz2_DirS2eCV5RRARogHYkqZf9QSy/view" class="btn-outline" target="_blank"><i class="fas fa-video"></i> Demo</a>
+                                <a href="https://drive.google.com/file/d/1AsryZYWNwp2LInghpDA_gCTeUgkbZ1XS/view?usp=drivesdk" class="btn-outline" target="_blank"><i class="fas fa-file-pdf"></i> Overview</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card reveal" data-category="ui">
+                        <div class="project-img">
+                            <div class="project-badge">02</div>
+                            <img src="https://res.cloudinary.com/dq84jhcak/image/upload/v1780245412/Screenshot_2026-05-31_220629_lurgt9.png" alt="QR Code Scam Detector">
+                        </div>
+                        <div class="project-info">
+                            <h3>QR Code Scam Detector</h3>
+                            <p>Security solution that detects malicious QR codes and alerts users to potential phishing and scam threats.</p>
+                            
+                            <div class="project-tech">
+                                <span class="tech-tag tech-blue">React</span>
+                                <span class="tech-tag tech-teal">Tailwind CSS</span>
+                                <span class="tech-tag tech-purple">Machine Learning</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="https://github.com/lakshmichaitanyapidugu/QR-Code-Scam-Detector" class="btn-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+                                <a href="https://drive.google.com/file/d/195P7dsMDhtxGzybv7fia79o_80Ajtck9/view?usp=drive_link" class="btn-outline" target="_blank"><i class="fas fa-file-pdf"></i> Overview</a>
+                                <a href="https://qr-code-scam-detector.onrender.com" class="btn-outline" target="_blank">Live <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card reveal" data-category="web">
+                        <div class="project-img">
+                            <div class="project-badge">03</div>
+                            <img src="https://res.cloudinary.com/dq84jhcak/image/upload/v1780246117/WhatsApp_Image_2026-05-31_at_10.18.11_PM_qwv9x2.jpg" alt="StudySphere">
+                        </div>
+                        <div class="project-info">
+                            <h3>StudySphere</h3>
+                            <p>AI-powered learning platform that delivers personalized study plans, productivity tools, and progress tracking.</p>
+                            
+                            <div class="project-tech">
+                                <span class="tech-tag tech-purple">Machine Learning</span>
+                                <span class="tech-tag tech-green">Node.js</span>
+                                <span class="tech-tag tech-green">Express.js</span>
+                            </div>
+                            
+                            <div class="project-actions">
+                                <a href="https://github.com/lakshmichaitanyapidugu/StudySphere-AI" class="btn-outline" target="_blank"><i class="fab fa-github"></i> Code</a>
+                                <a href="https://drive.google.com/file/d/1xVg-4-Sh3COIxqv21EjwsMPusethQ9nj/view?usp=sharing" class="btn-outline" target="_blank"><i class="fas fa-file-pdf"></i> Overview</a>
+                                <a href="https://study-sphere-ai-psi.vercel.app/" class="btn-outline" target="_blank">Live <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="internships" class="experience section glass-bg">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Internships</h2>
+                    <div class="title-line"></div>
+                    <p class="section-subtitle">Hands-on experience that shaped my skills, knowledge, and passion for building solutions.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Experience 1 -->
+                    <div class="timeline-item left-side reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2025</div>
+                        <div class="timeline-content">
+                            <div class="internship-header">
+                                <div class="company-logo">
+                                    <img src="https://res.cloudinary.com/dq84jhcak/image/upload/v1782200252/UIPath_oohqns.jpg" alt="UiPath Logo" class="logo-img">
+                                </div>
+                                <div class="internship-info">
+                                    <div class="timeline-badge">Jan - Mar 2025</div>
+                                    <h3>RPA Developer Virtual Internship</h3>
+                                    <h4 class="company-name">UiPath</h4>
+                                </div>
+                            </div>
+                            <p>Gained hands-on experience with UiPath tools, automation, and developed skills in robotic process automation.</p>
+                            <div class="internship-tech">
+                                <span class="tech-tag"><i class="fas fa-cog"></i> UiPath Studio</span>
+                                <span class="tech-tag"><i class="fas fa-robot"></i> Automation</span>
+                                <span class="tech-tag"><i class="fas fa-check-square"></i> Process Automation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience 2 -->
+                    <div class="timeline-item right-side reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-year">2026</div>
+                        <div class="timeline-content">
+                            <div class="internship-header">
+                                <div class="company-logo">
+                                    <img src="https://res.cloudinary.com/dq84jhcak/image/upload/v1782200245/intern_yuva_logo_dbtbm8.jpg" alt="Yuva Logo" class="logo-img">
+                                </div>
+                                <div class="internship-info">
+                                    <div class="timeline-badge">Jun - Jul 2026</div>
+                                    <h3>Junior Full Stack Developer Internship</h3>
+                                    <h4 class="company-name">Yuva Intern</h4>
+                                </div>
+                            </div>
+                            <p>Worked on full-stack development concepts, including front-end design, back-end programming, database management, and web application development.</p>
+                            <div class="internship-tech">
+                                <span class="tech-tag"><i class="fab fa-react" style="color: #61DAFB;"></i> React</span>
+                                <span class="tech-tag"><i class="fab fa-node-js" style="color: #68A063;"></i> Node.js</span>
+                                <span class="tech-tag"><i class="fas fa-database" style="color: #F29111;"></i> MySQL</span>
+                                <span class="tech-tag"><i class="fas fa-code" style="color: #4A90E2;"></i> REST APIs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">My Services</h2>
+                    <div class="title-line"></div>
+                    <p class="section-subtitle">Delivering high-quality digital solutions that help businesses grow and succeed.</p>
+                </div>
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card reveal">
+                        <div class="service-badge">01</div>
+                        <div class="service-icon"><i class="fas fa-code"></i></div>
+                        <h3>Full Stack Development</h3>
+                        <div class="service-line"></div>
+                        <p class="service-desc">Building scalable, secure, and high-performance web applications.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-desktop"></i> Frontend</li>
+                            <li><i class="fas fa-layer-group"></i> Backend</li>
+                            <li><i class="fas fa-cloud"></i> REST APIs</li>
+                            <li><i class="fas fa-database"></i> Databases</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card reveal active">
+                        <div class="service-badge">02</div>
+                        <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <div class="service-line"></div>
+                        <p class="service-desc">Designing intuitive and visually appealing user experiences.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-th-large"></i> Wireframing</li>
+                            <li><i class="fas fa-mouse-pointer"></i> Prototyping</li>
+                            <li><i class="fab fa-figma"></i> Figma Design</li>
+                            <li><i class="fas fa-mobile-alt"></i> Responsive Design</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card reveal">
+                        <div class="service-badge">03</div>
+                        <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                        <h3>Data Analytics</h3>
+                        <div class="service-line"></div>
+                        <p class="service-desc">Turning data into meaningful insights to drive informed decisions.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-broom"></i> Data Cleaning</li>
+                            <li><i class="fas fa-chart-bar"></i> Data Visualization</li>
+                            <li><i class="fas fa-search"></i> Exploratory Analysis</li>
+                            <li><i class="fas fa-lightbulb"></i> Business Insights</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info reveal">
+                        <h3>Let's talk about everything!</h3>
+                        <p>Feel free to reach out for collaborations or just a friendly hello. I'm always open to
+                            discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Pithapuram, Andhra Pradesh, India</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>lakshmichaitanyapidugu@gmail.com</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper reveal">
+                        <form id="contact-form" class="contact-form"
+                            action="https://formsubmit.co/lakshmichaitanyapidugu@gmail.com" method="POST">
+                            <!-- Optional: to disable the captcha -->
+                            <input type="hidden" name="_captcha" value="false">
+                            <!-- Optional: to redirect to a specific page or stay on page -->
+                            <input type="hidden" name="_next" value="#">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                                <span class="error-msg">Name is required</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Your Email</label>
+                                <span class="error-msg">Valid email is required</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" required placeholder=" ">
+                                <label for="subject">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message">Message</label>
+                                <span class="error-msg">Message cannot be empty</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <div class="form-success">Message sent successfully!</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>PLC.</h2>
+                    <p>Building Smart Solutions with Technology.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Me</h3>
+                    <div class="social-icons">
+                        <a href="https://github.com/lakshmichaitanyapidugu" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/lakshmi-chaitanya-pidugu/" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lakshmi Chaitanya Pidugu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Floating Social Media Links -->
+    <div class="floating-social">
+        <a href="https://github.com/lakshmichaitanyapidugu" class="float-icon" style="--i:1;"><i
+                class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/lakshmi-chaitanya-pidugu/" class="float-icon" style="--i:2;"><i
+                class="fab fa-linkedin-in"></i></a>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
